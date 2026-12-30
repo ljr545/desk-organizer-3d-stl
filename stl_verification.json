@@ -1,0 +1,44 @@
+[
+  {
+    "triangles": 1144,
+    "watertight_2manifold": true,
+    "bbox_mm": [
+      80,
+      32,
+      42
+    ],
+    "volume_cm3": 44.65,
+    "est_pla_grams": 24.9,
+    "file": "01_Desk_Edge_Cable_Comb_22mm.stl",
+    "title": "5-Slot Clamp-On Desk Cable Comb (22mm)",
+    "bytes": 57284
+  },
+  {
+    "triangles": 44,
+    "watertight_2manifold": true,
+    "bbox_mm": [
+      86.0,
+      76.0,
+      72.0
+    ],
+    "volume_cm3": 130.18,
+    "est_pla_grams": 72.6,
+    "file": "02_Dual_Angle_Phone_Tablet_Stand.stl",
+    "title": "Minimalist 62° Phone & Tablet Desk Stand",
+    "bytes": 2284
+  },
+  {
+    "triangles": 2236,
+    "watertight_2manifold": true,
+    "bbox_mm": [
+      108,
+      54,
+      22
+    ],
+    "volume_cm3": 98.44,
+    "est_pla_grams": 54.9,
+    "file": "03_USB_SD_MicroSD_Desk_Caddy.stl",
+    "title": "Precision USB-A + SD + MicroSD Desk Caddy",
+    "bytes": 111884
+  }
+]
